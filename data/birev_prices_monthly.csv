@@ -1,0 +1,271 @@
+period,filed_on,level,city,city_name_az,city_name_ru,city_name_en,place,place_name_az,place_name_ru,place_name_en,deal,category,median_price,price_unit,median_price_per_m2_azn,listings
+2026-11,2026-11-01,country,,,,,,,,,sale,apartment,215000,AZN,2711,1959
+2026-11,2026-11-01,country,,,,,,,,,sale,apartment_new_building,245000,AZN,2702,1426
+2026-11,2026-11-01,country,,,,,,,,,sale,apartment_old_building,165000,AZN,2722,533
+2026-11,2026-11-01,country,,,,,,,,,sale,house,150000,AZN,1095,879
+2026-11,2026-11-01,country,,,,,,,,,sale,land,96000,AZN,,481
+2026-11,2026-11-05,country,,,,,,,,,sale,office,900000,AZN,4003,5
+2026-11,2026-11-01,country,,,,,,,,,rent,apartment,700,AZN/month,,705
+2026-11,2026-11-01,country,,,,,,,,,rent,apartment_new_building,800,AZN/month,,497
+2026-11,2026-11-01,country,,,,,,,,,rent,apartment_old_building,600,AZN/month,,208
+2026-11,2026-11-01,country,,,,,,,,,rent,house,500,AZN/month,,123
+2026-11,2026-11-01,country,,,,,,,,,rent,land,800,AZN/month,,5
+2026-11,2026-11-01,country,,,,,,,,,rent,office,1200,AZN/month,,67
+2026-11,2026-11-01,country,,,,,,,,,daily_rent,apartment,70,AZN/night,,74
+2026-11,2026-11-01,country,,,,,,,,,daily_rent,apartment_new_building,78,AZN/night,,54
+2026-11,2026-11-01,country,,,,,,,,,daily_rent,apartment_old_building,60,AZN/night,,20
+2026-11,2026-11-01,country,,,,,,,,,daily_rent,house,150,AZN/night,,106
+2026-11,2026-11-01,city,baki,Bakı,Баку,Baku,,,,,sale,apartment,220000,AZN,2745,1881
+2026-11,2026-11-01,city,baki,Bakı,Баку,Baku,,,,,sale,apartment_new_building,249000,AZN,2738,1377
+2026-11,2026-11-01,city,baki,Bakı,Баку,Baku,,,,,sale,apartment_old_building,167000,AZN,2755,504
+2026-11,2026-11-01,city,baki,Bakı,Баку,Baku,,,,,sale,house,158000,AZN,1133,777
+2026-11,2026-11-01,city,baki,Bakı,Баку,Baku,,,,,sale,land,115000,AZN,,365
+2026-11,2026-11-05,city,baki,Bakı,Баку,Baku,,,,,sale,office,900000,AZN,4003,5
+2026-11,2026-11-01,city,baki,Bakı,Баку,Baku,,,,,rent,apartment,750,AZN/month,,663
+2026-11,2026-11-01,city,baki,Bakı,Баку,Baku,,,,,rent,apartment_new_building,850,AZN/month,,463
+2026-11,2026-11-01,city,baki,Bakı,Баку,Baku,,,,,rent,apartment_old_building,600,AZN/month,,200
+2026-11,2026-11-01,city,baki,Bakı,Баку,Baku,,,,,rent,house,500,AZN/month,,115
+2026-11,2026-11-12,city,baki,Bakı,Баку,Baku,,,,,rent,land,800,AZN/month,,5
+2026-11,2026-11-01,city,baki,Bakı,Баку,Baku,,,,,rent,office,1200,AZN/month,,67
+2026-11,2026-11-01,city,baki,Bakı,Баку,Baku,,,,,daily_rent,apartment,70,AZN/night,,70
+2026-11,2026-11-01,city,baki,Bakı,Баку,Baku,,,,,daily_rent,apartment_new_building,80,AZN/night,,51
+2026-11,2026-11-01,city,baki,Bakı,Баку,Baku,,,,,daily_rent,apartment_old_building,70,AZN/night,,19
+2026-11,2026-11-01,city,baki,Bakı,Баку,Baku,,,,,daily_rent,house,160,AZN/night,,51
+2026-11,2026-11-01,city,gence,Gəncə,Гянджа,Ganja,,,,,sale,apartment,77500,AZN,1582,8
+2026-11,2026-11-01,city,gence,Gəncə,Гянджа,Ganja,,,,,sale,apartment_old_building,72500,AZN,1582,6
+2026-11,2026-11-05,city,gence,Gəncə,Гянджа,Ganja,,,,,sale,house,190000,AZN,1000,5
+2026-11,2026-11-05,city,gence,Gəncə,Гянджа,Ganja,,,,,rent,apartment,450,AZN/month,,5
+2026-11,2026-11-05,city,gence,Gəncə,Гянджа,Ganja,,,,,rent,apartment_old_building,450,AZN/month,,5
+2026-11,2026-11-11,city,goycay,Göyçay,Гёйчай,Goychay,,,,,sale,land,27000,AZN,,5
+2026-11,2026-11-06,city,ismayilli,İsmayıllı,Исмаиллы,Ismayilli,,,,,sale,house,130000,AZN,1100,5
+2026-11,2026-11-01,city,ismayilli,İsmayıllı,Исмаиллы,Ismayilli,,,,,sale,land,81650,AZN,,8
+2026-11,2026-11-05,city,ismayilli,İsmayıllı,Исмаиллы,Ismayilli,,,,,daily_rent,house,120,AZN/night,,7
+2026-11,2026-11-08,city,lenkeran,Lənkəran,Ленкорань,Lankaran,,,,,sale,house,110000,AZN,435,5
+2026-11,2026-11-05,city,lenkeran,Lənkəran,Ленкорань,Lankaran,,,,,sale,land,135000,AZN,,5
+2026-11,2026-11-06,city,qax,Qax,Гах,Gakh,,,,,sale,land,23000,AZN,,5
+2026-11,2026-11-01,city,qebele,Qəbələ,Габала,Gabala,,,,,sale,house,210000,AZN,1318,17
+2026-11,2026-11-01,city,qebele,Qəbələ,Габала,Gabala,,,,,sale,land,60500,AZN,,26
+2026-11,2026-11-01,city,qebele,Qəbələ,Габала,Gabala,,,,,daily_rent,house,130,AZN/night,,19
+2026-11,2026-11-01,city,quba,Quba,Губа,Guba,,,,,sale,house,155000,AZN,800,11
+2026-11,2026-11-01,city,quba,Quba,Губа,Guba,,,,,sale,land,93000,AZN,,15
+2026-11,2026-11-01,city,quba,Quba,Губа,Guba,,,,,daily_rent,house,165,AZN/night,,18
+2026-11,2026-11-01,city,qusar,Qusar,Гусар,Gusar,,,,,sale,land,220000,AZN,,7
+2026-11,2026-11-18,city,qusar,Qusar,Гусар,Gusar,,,,,daily_rent,house,80,AZN/night,,5
+2026-11,2026-11-06,city,sabran,Şabran,Шабран,Shabran,,,,,sale,land,33000,AZN,,6
+2026-11,2026-11-01,city,samaxi,Şamaxı,Шамахы,Shamakhi,,,,,sale,house,90000,AZN,850,11
+2026-11,2026-11-01,city,samaxi,Şamaxı,Шамахы,Shamakhi,,,,,sale,land,82500,AZN,,8
+2026-11,2026-11-14,city,samaxi,Şamaxı,Шамахы,Shamakhi,,,,,daily_rent,house,170,AZN/night,,5
+2026-11,2026-11-01,city,sumqayit,Sumqayıt,Сумгаит,Sumgait,,,,,sale,apartment,135000,AZN,1812,61
+2026-11,2026-11-01,city,sumqayit,Sumqayıt,Сумгаит,Sumgait,,,,,sale,apartment_new_building,160000,AZN,1812,41
+2026-11,2026-11-01,city,sumqayit,Sumqayıt,Сумгаит,Sumgait,,,,,sale,apartment_old_building,105000,AZN,1802,20
+2026-11,2026-11-01,city,sumqayit,Sumqayıt,Сумгаит,Sumgait,,,,,sale,house,121000,AZN,963,20
+2026-11,2026-11-01,city,sumqayit,Sumqayıt,Сумгаит,Sumgait,,,,,sale,land,57000,AZN,,11
+2026-11,2026-11-01,city,sumqayit,Sumqayıt,Сумгаит,Sumgait,,,,,rent,apartment,500,AZN/month,,37
+2026-11,2026-11-01,city,sumqayit,Sumqayıt,Сумгаит,Sumgait,,,,,rent,apartment_new_building,500,AZN/month,,33
+2026-11,2026-11-05,city,sumqayit,Sumqayıt,Сумгаит,Sumgait,,,,,rent,apartment_old_building,435,AZN/month,,6
+2026-11,2026-11-01,city,xacmaz,Xaçmaz,Хачмаз,Khachmaz,,,,,sale,house,77500,AZN,833,7
+2026-11,2026-11-01,city,xacmaz,Xaçmaz,Хачмаз,Khachmaz,,,,,sale,land,89000,AZN,,7
+2026-11,2026-11-05,city,xizi,Xızı,Хызы,Khizi,,,,,sale,land,65000,AZN,,6
+2026-11,2026-11-22,city,zaqatala,Zaqatala,Загатала,Zagatala,,,,,sale,land,95850,AZN,,5
+2026-11,2026-11-05,district,baki,Bakı,Баку,Baku,abseron,Abşeron,Абшерон,Absheron,sale,apartment,109500,AZN,1690,280
+2026-11,2026-11-05,district,baki,Bakı,Баку,Baku,abseron,Abşeron,Абшерон,Absheron,rent,apartment,450,AZN/month,,128
+2026-11,2026-11-05,district,baki,Bakı,Баку,Baku,bineqedi,Binəqədi,Бинагади,Binagadi,sale,apartment,196000,AZN,2592,171
+2026-11,2026-11-05,district,baki,Bakı,Баку,Baku,bineqedi,Binəqədi,Бинагади,Binagadi,rent,apartment,650,AZN/month,,64
+2026-11,2026-11-05,district,baki,Bakı,Баку,Baku,nerimanov,Nərimanov,Нариманов,Narimanov,sale,apartment,307500,AZN,3376,184
+2026-11,2026-11-05,district,baki,Bakı,Баку,Baku,nerimanov,Nərimanov,Нариманов,Narimanov,rent,apartment,965,AZN/month,,84
+2026-11,2026-11-05,district,baki,Bakı,Баку,Baku,nesimi,Nəsimi,Насими,Nasimi,sale,apartment,310000,AZN,3312,232
+2026-11,2026-11-05,district,baki,Bakı,Баку,Baku,nesimi,Nəsimi,Насими,Nasimi,rent,apartment,1000,AZN/month,,100
+2026-11,2026-11-05,district,baki,Bakı,Баку,Baku,nizami,Nizami,Низами,Nizami,sale,apartment,217000,AZN,2850,153
+2026-11,2026-11-05,district,baki,Bakı,Баку,Baku,nizami,Nizami,Низами,Nizami,rent,apartment,650,AZN/month,,55
+2026-11,2026-11-05,district,baki,Bakı,Баку,Baku,qaradag,Qaradağ,Гарадаг,Garadagh,sale,apartment,136000,AZN,1867,23
+2026-11,2026-11-05,district,baki,Bakı,Баку,Baku,qaradag,Qaradağ,Гарадаг,Garadagh,rent,apartment,500,AZN/month,,11
+2026-11,2026-11-05,district,baki,Bakı,Баку,Baku,sabuncu,Sabunçu,Сабунчи,Sabunchu,sale,apartment,185000,AZN,2732,121
+2026-11,2026-11-05,district,baki,Bakı,Баку,Baku,sabuncu,Sabunçu,Сабунчи,Sabunchu,rent,apartment,700,AZN/month,,36
+2026-11,2026-11-05,district,baki,Bakı,Баку,Baku,sebail,Səbail,Сабаил,Sabail,sale,apartment,278000,AZN,3500,79
+2026-11,2026-11-05,district,baki,Bakı,Баку,Baku,sebail,Səbail,Сабаил,Sabail,rent,apartment,1100,AZN/month,,37
+2026-11,2026-11-05,district,baki,Bakı,Баку,Baku,suraxani,Suraxanı,Сураханы,Surakhani,sale,apartment,141000,AZN,2208,88
+2026-11,2026-11-05,district,baki,Bakı,Баку,Baku,suraxani,Suraxanı,Сураханы,Surakhani,rent,apartment,500,AZN/month,,37
+2026-11,2026-11-05,district,baki,Bakı,Баку,Baku,xetai,Xətai,Хатаи,Khatai,sale,apartment,242000,AZN,2775,271
+2026-11,2026-11-05,district,baki,Bakı,Баку,Baku,xetai,Xətai,Хатаи,Khatai,rent,apartment,1025,AZN/month,,112
+2026-11,2026-11-05,district,baki,Bakı,Баку,Baku,xezer,Xəzər,Хазар,Khazar,sale,apartment,114450,AZN,1964,14
+2026-11,2026-11-05,district,baki,Bakı,Баку,Baku,xezer,Xəzər,Хазар,Khazar,rent,apartment,550,AZN/month,,8
+2026-11,2026-11-05,district,baki,Bakı,Баку,Baku,yasamal,Yasamal,Ясамал,Yasamal,sale,apartment,253500,AZN,3053,264
+2026-11,2026-11-05,district,baki,Bakı,Баку,Baku,yasamal,Yasamal,Ясамал,Yasamal,rent,apartment,700,AZN/month,,104
+2026-11,2026-11-05,metro,baki,Bakı,Баку,Baku,20-yanvar,"20 Yanvar","20 Января","20 Yanvar",sale,apartment,232500,AZN,3000,68
+2026-11,2026-11-05,metro,baki,Bakı,Баку,Baku,20-yanvar,"20 Yanvar","20 Января","20 Yanvar",rent,apartment,600,AZN/month,,27
+2026-11,2026-11-05,metro,baki,Bakı,Баку,Baku,28-may,"28 May","28 Мая","28 May",sale,apartment,380000,AZN,3455,97
+2026-11,2026-11-05,metro,baki,Bakı,Баку,Baku,28-may,"28 May","28 Мая","28 May",rent,apartment,1200,AZN/month,,43
+2026-11,2026-11-05,metro,baki,Bakı,Баку,Baku,8-noyabr,"8 Noyabr","8 Ноября","8 Noyabr",sale,apartment,318000,AZN,3194,33
+2026-11,2026-11-05,metro,baki,Bakı,Баку,Baku,8-noyabr,"8 Noyabr","8 Ноября","8 Noyabr",rent,apartment,1150,AZN/month,,10
+2026-11,2026-11-05,metro,baki,Bakı,Баку,Baku,avtovagzal,Avtovağzal,Автовагзал,Avtovaghzal,sale,apartment,130000,AZN,1739,19
+2026-11,2026-11-22,metro,baki,Bakı,Баку,Baku,avtovagzal,Avtovağzal,Автовагзал,Avtovaghzal,rent,apartment,650,AZN/month,,5
+2026-11,2026-11-05,metro,baki,Bakı,Баку,Baku,azadliq-prospekti,"Azadlıq Prospekti","Азадлыг проспекти","Azadlig prospekti",sale,apartment,238500,AZN,2761,48
+2026-11,2026-11-05,metro,baki,Bakı,Баку,Baku,azadliq-prospekti,"Azadlıq Prospekti","Азадлыг проспекти","Azadlig prospekti",rent,apartment,725,AZN/month,,22
+2026-11,2026-11-05,metro,baki,Bakı,Баку,Baku,bakmil,Bakmil,Бакмил,Bakmil,sale,apartment,378500,AZN,3649,10
+2026-11,2026-11-05,metro,baki,Bakı,Баку,Baku,bakmil,Bakmil,Бакмил,Bakmil,rent,apartment,800,AZN/month,,6
+2026-11,2026-11-29,metro,baki,Bakı,Баку,Baku,cefer-cabbarli,"Cəfər Cabbarlı","Джафар Джаббарлы","Jafar Jabbarli",rent,apartment,900,AZN/month,,5
+2026-11,2026-11-05,metro,baki,Bakı,Баку,Baku,dernegul,Dərnəgül,Дарнагюль,Darnagul,sale,apartment,225000,AZN,3164,11
+2026-11,2026-11-05,metro,baki,Bakı,Баку,Baku,dernegul,Dərnəgül,Дарнагюль,Darnagul,rent,apartment,600,AZN/month,,9
+2026-11,2026-11-05,metro,baki,Bakı,Баку,Baku,ehmedli,Əhmədli,Ахмедлы,Ahmadli,sale,apartment,195000,AZN,2569,57
+2026-11,2026-11-05,metro,baki,Bakı,Баку,Baku,ehmedli,Əhmədli,Ахмедлы,Ahmadli,rent,apartment,630,AZN/month,,17
+2026-11,2026-11-05,metro,baki,Bakı,Баку,Baku,elmler-akademiyasi,"Elmlər Akademiyası","Элмляр Академиясы","Elmlar Akademiyasi",sale,apartment,302500,AZN,3222,64
+2026-11,2026-11-05,metro,baki,Bakı,Баку,Baku,elmler-akademiyasi,"Elmlər Akademiyası","Элмляр Академиясы","Elmlar Akademiyasi",rent,apartment,750,AZN/month,,27
+2026-11,2026-11-05,metro,baki,Bakı,Баку,Baku,genclik,Gənclik,Гянджлик,Ganjlik,sale,apartment,280000,AZN,3245,40
+2026-11,2026-11-05,metro,baki,Bakı,Баку,Baku,genclik,Gənclik,Гянджлик,Ganjlik,rent,apartment,1000,AZN/month,,28
+2026-11,2026-11-05,metro,baki,Bakı,Баку,Baku,hezi-aslanov,"Həzi Aslanov","Ази Асланов","Hazi Aslanov",sale,apartment,205000,AZN,2500,89
+2026-11,2026-11-05,metro,baki,Bakı,Баку,Baku,hezi-aslanov,"Həzi Aslanov","Ази Асланов","Hazi Aslanov",rent,apartment,650,AZN/month,,21
+2026-11,2026-11-05,metro,baki,Bakı,Баку,Baku,iceriseher,İçərişəhər,Ичеришехер,Icherisheher,sale,apartment,450000,AZN,3827,17
+2026-11,2026-11-05,metro,baki,Bakı,Баку,Baku,iceriseher,İçərişəhər,Ичеришехер,Icherisheher,rent,apartment,950,AZN/month,,16
+2026-11,2026-11-05,metro,baki,Bakı,Баку,Baku,insaatcilar,İnşaatçılar,Иншаатчылар,Inshaatchilar,sale,apartment,233950,AZN,2764,68
+2026-11,2026-11-05,metro,baki,Bakı,Баку,Baku,insaatcilar,İnşaatçılar,Иншаатчылар,Inshaatchilar,rent,apartment,650,AZN/month,,28
+2026-11,2026-11-05,metro,baki,Bakı,Баку,Baku,koroglu,Koroğlu,Кёроглу,Koroglu,sale,apartment,238000,AZN,3159,27
+2026-11,2026-11-05,metro,baki,Bakı,Баку,Baku,koroglu,Koroğlu,Кёроглу,Koroglu,rent,apartment,600,AZN/month,,5
+2026-11,2026-11-05,metro,baki,Bakı,Баку,Baku,memar-ecemi,"Memar Əcəmi","Мемар Аджеми","Memar Ajami",sale,apartment,195500,AZN,2782,56
+2026-11,2026-11-05,metro,baki,Bakı,Баку,Baku,memar-ecemi,"Memar Əcəmi","Мемар Аджеми","Memar Ajami",rent,apartment,650,AZN/month,,17
+2026-11,2026-11-05,metro,baki,Bakı,Баку,Baku,neftciler,Neftçilər,Нефтчиляр,Neftchilar,sale,apartment,224000,AZN,2700,35
+2026-11,2026-11-05,metro,baki,Bakı,Баку,Baku,neftciler,Neftçilər,Нефтчиляр,Neftchilar,rent,apartment,600,AZN/month,,17
+2026-11,2026-11-05,metro,baki,Bakı,Баку,Baku,neriman-nerimanov,"Nəriman Nərimanov","Нариман Нариманов","Nariman Narimanov",sale,apartment,315000,AZN,3355,68
+2026-11,2026-11-05,metro,baki,Bakı,Баку,Baku,neriman-nerimanov,"Nəriman Nərimanov","Нариман Нариманов","Nariman Narimanov",rent,apartment,1000,AZN/month,,23
+2026-11,2026-11-05,metro,baki,Bakı,Баку,Baku,nesimi,Nəsimi,Насими,Nasimi,sale,apartment,210500,AZN,2787,14
+2026-11,2026-11-05,metro,baki,Bakı,Баку,Baku,nesimi,Nəsimi,Насими,Nasimi,rent,apartment,600,AZN/month,,11
+2026-11,2026-11-05,metro,baki,Bakı,Баку,Baku,nizami,Nizami,Низами,Nizami,sale,apartment,342150,AZN,3419,52
+2026-11,2026-11-05,metro,baki,Bakı,Баку,Baku,nizami,Nizami,Низами,Nizami,rent,apartment,1400,AZN/month,,27
+2026-11,2026-11-05,metro,baki,Bakı,Баку,Baku,qara-qarayev,"Qara Qarayev","Гара Гараев","Gara Garayev",sale,apartment,218000,AZN,3007,62
+2026-11,2026-11-05,metro,baki,Bakı,Баку,Baku,qara-qarayev,"Qara Qarayev","Гара Гараев","Gara Garayev",rent,apartment,640,AZN/month,,26
+2026-11,2026-11-05,metro,baki,Bakı,Баку,Baku,sah-ismayil-xetai,"Şah İsmayıl Xətai","Шах Исмаил Хатаи","Shah Ismayil Khatai",sale,apartment,378000,AZN,3538,57
+2026-11,2026-11-05,metro,baki,Bakı,Баку,Baku,sah-ismayil-xetai,"Şah İsmayıl Xətai","Шах Исмаил Хатаи","Shah Ismayil Khatai",rent,apartment,1500,AZN/month,,37
+2026-11,2026-11-05,metro,baki,Bakı,Баку,Baku,sahil,Sahil,Сахил,Sahil,sale,apartment,315000,AZN,4900,10
+2026-11,2026-11-05,metro,baki,Bakı,Баку,Baku,sahil,Sahil,Сахил,Sahil,rent,apartment,1500,AZN/month,,6
+2026-11,2026-11-05,metro,baki,Bakı,Баку,Baku,xalqlar-dostlugu,"Xalqlar Dostluğu","Халглар Достлугу","Khalglar Dostlugu",sale,apartment,187000,AZN,2478,36
+2026-11,2026-11-05,metro,baki,Bakı,Баку,Baku,xalqlar-dostlugu,"Xalqlar Dostluğu","Халглар Достлугу","Khalglar Dostlugu",rent,apartment,575,AZN/month,,12
+2026-12,2026-12-01,country,,,,,,,,,sale,apartment,213750,AZN,2757,2322
+2026-12,2026-12-01,country,,,,,,,,,sale,apartment_new_building,240000,AZN,2741,1656
+2026-12,2026-12-01,country,,,,,,,,,sale,apartment_old_building,175000,AZN,2781,666
+2026-12,2026-12-01,country,,,,,,,,,sale,house,161000,AZN,1090,759
+2026-12,2026-12-01,country,,,,,,,,,sale,land,100000,AZN,,435
+2026-12,2026-12-01,country,,,,,,,,,sale,office,444000,AZN,3700,15
+2026-12,2026-12-01,country,,,,,,,,,rent,apartment,650,AZN/month,,1567
+2026-12,2026-12-01,country,,,,,,,,,rent,apartment_new_building,700,AZN/month,,964
+2026-12,2026-12-01,country,,,,,,,,,rent,apartment_old_building,600,AZN/month,,603
+2026-12,2026-12-01,country,,,,,,,,,rent,house,500,AZN/month,,103
+2026-12,2026-12-01,country,,,,,,,,,rent,office,1150,AZN/month,,96
+2026-12,2026-12-01,country,,,,,,,,,daily_rent,apartment,65,AZN/night,,55
+2026-12,2026-12-01,country,,,,,,,,,daily_rent,apartment_new_building,70,AZN/night,,44
+2026-12,2026-12-01,country,,,,,,,,,daily_rent,apartment_old_building,50,AZN/night,,11
+2026-12,2026-12-01,country,,,,,,,,,daily_rent,house,150,AZN/night,,91
+2026-12,2026-12-01,city,baki,Bakı,Баку,Baku,,,,,sale,apartment,220000,AZN,2788,2230
+2026-12,2026-12-01,city,baki,Bakı,Баку,Baku,,,,,sale,apartment_new_building,246000,AZN,2778,1591
+2026-12,2026-12-01,city,baki,Bakı,Баку,Baku,,,,,sale,apartment_old_building,178000,AZN,2818,639
+2026-12,2026-12-01,city,baki,Bakı,Баку,Baku,,,,,sale,house,165000,AZN,1125,661
+2026-12,2026-12-01,city,baki,Bakı,Баку,Baku,,,,,sale,land,120000,AZN,,328
+2026-12,2026-12-01,city,baki,Bakı,Баку,Baku,,,,,sale,office,444000,AZN,3700,15
+2026-12,2026-12-01,city,baki,Bakı,Баку,Baku,,,,,rent,apartment,650,AZN/month,,1545
+2026-12,2026-12-01,city,baki,Bakı,Баку,Baku,,,,,rent,apartment_new_building,700,AZN/month,,954
+2026-12,2026-12-01,city,baki,Bakı,Баку,Baku,,,,,rent,apartment_old_building,600,AZN/month,,591
+2026-12,2026-12-01,city,baki,Bakı,Баку,Baku,,,,,rent,house,500,AZN/month,,100
+2026-12,2026-12-01,city,baki,Bakı,Баку,Baku,,,,,rent,office,1200,AZN/month,,95
+2026-12,2026-12-01,city,baki,Bakı,Баку,Baku,,,,,daily_rent,apartment,65,AZN/night,,53
+2026-12,2026-12-01,city,baki,Bakı,Баку,Baku,,,,,daily_rent,apartment_new_building,70,AZN/night,,42
+2026-12,2026-12-01,city,baki,Bakı,Баку,Baku,,,,,daily_rent,apartment_old_building,50,AZN/night,,11
+2026-12,2026-12-01,city,baki,Bakı,Баку,Baku,,,,,daily_rent,house,150,AZN/night,,39
+2026-12,2026-12-07,city,gence,Gəncə,Гянджа,Ganja,,,,,sale,apartment,82000,AZN,1577,5
+2026-12,2026-12-15,city,gence,Gəncə,Гянджа,Ganja,,,,,sale,apartment_old_building,72000,AZN,1886,5
+2026-12,2026-12-01,city,gence,Gəncə,Гянджа,Ganja,,,,,sale,house,135000,AZN,734,6
+2026-12,2026-12-01,city,ismayilli,İsmayıllı,Исмаиллы,Ismayilli,,,,,sale,land,71750,AZN,,10
+2026-12,2026-12-01,city,ismayilli,İsmayıllı,Исмаиллы,Ismayilli,,,,,daily_rent,house,120,AZN/night,,7
+2026-12,2026-12-01,city,lenkeran,Lənkəran,Ленкорань,Lankaran,,,,,sale,land,32000,AZN,,6
+2026-12,2026-12-02,city,qax,Qax,Гах,Gakh,,,,,daily_rent,house,170,AZN/night,,6
+2026-12,2026-12-01,city,qebele,Qəbələ,Габала,Gabala,,,,,sale,house,159500,AZN,1273,12
+2026-12,2026-12-01,city,qebele,Qəbələ,Габала,Gabala,,,,,sale,land,75000,AZN,,27
+2026-12,2026-12-01,city,qebele,Qəbələ,Габала,Gabala,,,,,daily_rent,house,130,AZN/night,,16
+2026-12,2026-12-01,city,quba,Quba,Губа,Guba,,,,,sale,house,147500,AZN,968,14
+2026-12,2026-12-01,city,quba,Quba,Губа,Guba,,,,,sale,land,32000,AZN,,6
+2026-12,2026-12-01,city,quba,Quba,Губа,Guba,,,,,daily_rent,house,90,AZN/night,,11
+2026-12,2026-12-01,city,qusar,Qusar,Гусар,Gusar,,,,,sale,land,35000,AZN,,7
+2026-12,2026-12-01,city,qusar,Qusar,Гусар,Gusar,,,,,daily_rent,house,100,AZN/night,,5
+2026-12,2026-12-01,city,sabran,Şabran,Шабран,Shabran,,,,,sale,land,125000,AZN,,6
+2026-12,2026-12-01,city,samaxi,Şamaxı,Шамахы,Shamakhi,,,,,sale,house,222500,AZN,801,8
+2026-12,2026-12-01,city,samaxi,Şamaxı,Шамахы,Shamakhi,,,,,sale,land,51000,AZN,,9
+2026-12,2026-12-15,city,seki,Şəki,Шеки,Shaki,,,,,sale,land,150000,AZN,,5
+2026-12,2026-12-01,city,sumqayit,Sumqayıt,Сумгаит,Sumgait,,,,,sale,apartment,133500,AZN,1758,76
+2026-12,2026-12-01,city,sumqayit,Sumqayıt,Сумгаит,Sumgait,,,,,sale,apartment_new_building,135000,AZN,1753,59
+2026-12,2026-12-01,city,sumqayit,Sumqayıt,Сумгаит,Sumgait,,,,,sale,apartment_old_building,130000,AZN,1865,17
+2026-12,2026-12-01,city,sumqayit,Sumqayıt,Сумгаит,Sumgait,,,,,sale,house,130000,AZN,794,23
+2026-12,2026-12-01,city,sumqayit,Sumqayıt,Сумгаит,Sumgait,,,,,sale,land,66000,AZN,,6
+2026-12,2026-12-01,city,sumqayit,Sumqayıt,Сумгаит,Sumgait,,,,,rent,apartment,475,AZN/month,,18
+2026-12,2026-12-01,city,sumqayit,Sumqayıt,Сумгаит,Sumgait,,,,,rent,apartment_new_building,500,AZN/month,,9
+2026-12,2026-12-01,city,sumqayit,Sumqayıt,Сумгаит,Sumgait,,,,,rent,apartment_old_building,400,AZN/month,,9
+2026-12,2026-12-01,city,xacmaz,Xaçmaz,Хачмаз,Khachmaz,,,,,sale,house,97000,AZN,524,5
+2026-12,2026-12-01,city,xacmaz,Xaçmaz,Хачмаз,Khachmaz,,,,,sale,land,30000,AZN,,5
+2026-12,2026-12-01,city,zaqatala,Zaqatala,Загатала,Zagatala,,,,,sale,land,95850,AZN,,5
+2026-12,2026-12-01,district,baki,Bakı,Баку,Baku,abseron,Abşeron,Абшерон,Absheron,sale,apartment,109000,AZN,1692,274
+2026-12,2026-12-01,district,baki,Bakı,Баку,Baku,abseron,Abşeron,Абшерон,Absheron,rent,apartment,430,AZN/month,,137
+2026-12,2026-12-01,district,baki,Bakı,Баку,Baku,bineqedi,Binəqədi,Бинагади,Binagadi,sale,apartment,191500,AZN,2767,210
+2026-12,2026-12-01,district,baki,Bakı,Баку,Baku,bineqedi,Binəqədi,Бинагади,Binagadi,rent,apartment,650,AZN/month,,117
+2026-12,2026-12-01,district,baki,Bakı,Баку,Baku,nerimanov,Nərimanov,Нариманов,Narimanov,sale,apartment,301500,AZN,3237,242
+2026-12,2026-12-01,district,baki,Bakı,Баку,Baku,nerimanov,Nərimanov,Нариманов,Narimanov,rent,apartment,750,AZN/month,,152
+2026-12,2026-12-01,district,baki,Bakı,Баку,Baku,nesimi,Nəsimi,Насими,Nasimi,sale,apartment,300000,AZN,3214,294
+2026-12,2026-12-01,district,baki,Bakı,Баку,Baku,nesimi,Nəsimi,Насими,Nasimi,rent,apartment,700,AZN/month,,241
+2026-12,2026-12-01,district,baki,Bakı,Баку,Baku,nizami,Nizami,Низами,Nizami,sale,apartment,225000,AZN,2916,162
+2026-12,2026-12-01,district,baki,Bakı,Баку,Baku,nizami,Nizami,Низами,Nizami,rent,apartment,650,AZN/month,,116
+2026-12,2026-12-01,district,baki,Bakı,Баку,Baku,qaradag,Qaradağ,Гарадаг,Garadagh,sale,apartment,125000,AZN,1722,23
+2026-12,2026-12-03,district,baki,Bakı,Баку,Baku,qaradag,Qaradağ,Гарадаг,Garadagh,rent,apartment,450,AZN/month,,5
+2026-12,2026-12-01,district,baki,Bakı,Баку,Baku,sabuncu,Sabunçu,Сабунчи,Sabunchu,sale,apartment,209500,AZN,2902,116
+2026-12,2026-12-01,district,baki,Bakı,Баку,Baku,sabuncu,Sabunçu,Сабунчи,Sabunchu,rent,apartment,600,AZN/month,,62
+2026-12,2026-12-01,district,baki,Bakı,Баку,Baku,sebail,Səbail,Сабаил,Sabail,sale,apartment,325000,AZN,3171,86
+2026-12,2026-12-01,district,baki,Bakı,Баку,Baku,sebail,Səbail,Сабаил,Sabail,rent,apartment,700,AZN/month,,76
+2026-12,2026-12-01,district,baki,Bakı,Баку,Baku,suraxani,Suraxanı,Сураханы,Surakhani,sale,apartment,150000,AZN,2208,93
+2026-12,2026-12-01,district,baki,Bakı,Баку,Baku,suraxani,Suraxanı,Сураханы,Surakhani,rent,apartment,500,AZN/month,,58
+2026-12,2026-12-01,district,baki,Bakı,Баку,Baku,xetai,Xətai,Хатаи,Khatai,sale,apartment,225000,AZN,2792,403
+2026-12,2026-12-01,district,baki,Bakı,Баку,Baku,xetai,Xətai,Хатаи,Khatai,rent,apartment,650,AZN/month,,271
+2026-12,2026-12-05,district,baki,Bakı,Баку,Baku,xezer,Xəzər,Хазар,Khazar,sale,apartment,145500,AZN,2732,6
+2026-12,2026-12-01,district,baki,Bakı,Баку,Baku,xezer,Xəzər,Хазар,Khazar,rent,apartment,450,AZN/month,,7
+2026-12,2026-12-01,district,baki,Bakı,Баку,Baku,yasamal,Yasamal,Ясамал,Yasamal,sale,apartment,244000,AZN,2884,322
+2026-12,2026-12-01,district,baki,Bakı,Баку,Baku,yasamal,Yasamal,Ясамал,Yasamal,rent,apartment,650,AZN/month,,305
+2026-12,2026-12-01,metro,baki,Bakı,Баку,Baku,20-yanvar,"20 Yanvar","20 Января","20 Yanvar",sale,apartment,237500,AZN,2863,80
+2026-12,2026-12-01,metro,baki,Bakı,Баку,Baku,20-yanvar,"20 Yanvar","20 Января","20 Yanvar",rent,apartment,650,AZN/month,,82
+2026-12,2026-12-01,metro,baki,Bakı,Баку,Baku,28-may,"28 May","28 Мая","28 May",sale,apartment,388000,AZN,3459,119
+2026-12,2026-12-01,metro,baki,Bakı,Баку,Baku,28-may,"28 May","28 Мая","28 May",rent,apartment,899,AZN/month,,79
+2026-12,2026-12-01,metro,baki,Bakı,Баку,Baku,8-noyabr,"8 Noyabr","8 Ноября","8 Noyabr",sale,apartment,267000,AZN,3018,29
+2026-12,2026-12-01,metro,baki,Bakı,Баку,Baku,8-noyabr,"8 Noyabr","8 Ноября","8 Noyabr",rent,apartment,850,AZN/month,,35
+2026-12,2026-12-01,metro,baki,Bakı,Баку,Baku,avtovagzal,Avtovağzal,Автовагзал,Avtovaghzal,sale,apartment,148000,AZN,2217,25
+2026-12,2026-12-06,metro,baki,Bakı,Баку,Baku,avtovagzal,Avtovağzal,Автовагзал,Avtovaghzal,rent,apartment,650,AZN/month,,5
+2026-12,2026-12-01,metro,baki,Bakı,Баку,Baku,azadliq-prospekti,"Azadlıq Prospekti","Азадлыг проспекти","Azadlig prospekti",sale,apartment,235000,AZN,2856,64
+2026-12,2026-12-01,metro,baki,Bakı,Баку,Baku,azadliq-prospekti,"Azadlıq Prospekti","Азадлыг проспекти","Azadlig prospekti",rent,apartment,650,AZN/month,,37
+2026-12,2026-12-01,metro,baki,Bakı,Баку,Baku,bakmil,Bakmil,Бакмил,Bakmil,sale,apartment,302000,AZN,3704,16
+2026-12,2026-12-01,metro,baki,Bakı,Баку,Baku,bakmil,Bakmil,Бакмил,Bakmil,rent,apartment,1000,AZN/month,,14
+2026-12,2026-12-01,metro,baki,Bakı,Баку,Baku,cefer-cabbarli,"Cəfər Cabbarlı","Джафар Джаббарлы","Jafar Jabbarli",rent,apartment,900,AZN/month,,5
+2026-12,2026-12-01,metro,baki,Bakı,Баку,Baku,dernegul,Dərnəgül,Дарнагюль,Darnagul,sale,apartment,247000,AZN,3112,16
+2026-12,2026-12-01,metro,baki,Bakı,Баку,Baku,dernegul,Dərnəgül,Дарнагюль,Darnagul,rent,apartment,750,AZN/month,,16
+2026-12,2026-12-01,metro,baki,Bakı,Баку,Baku,ehmedli,Əhmədli,Ахмедлы,Ahmadli,sale,apartment,193000,AZN,2646,77
+2026-12,2026-12-01,metro,baki,Bakı,Баку,Baku,ehmedli,Əhmədli,Ахмедлы,Ahmadli,rent,apartment,650,AZN/month,,51
+2026-12,2026-12-01,metro,baki,Bakı,Баку,Baku,elmler-akademiyasi,"Elmlər Akademiyası","Элмляр Академиясы","Elmlar Akademiyasi",sale,apartment,305000,AZN,3322,77
+2026-12,2026-12-01,metro,baki,Bakı,Баку,Baku,elmler-akademiyasi,"Elmlər Akademiyası","Элмляр Академиясы","Elmlar Akademiyasi",rent,apartment,650,AZN/month,,90
+2026-12,2026-12-01,metro,baki,Bakı,Баку,Baku,genclik,Gənclik,Гянджлик,Ganjlik,sale,apartment,318500,AZN,3212,72
+2026-12,2026-12-01,metro,baki,Bakı,Баку,Baku,genclik,Gənclik,Гянджлик,Ganjlik,rent,apartment,849,AZN/month,,40
+2026-12,2026-12-01,metro,baki,Bakı,Баку,Baku,hezi-aslanov,"Həzi Aslanov","Ази Асланов","Hazi Aslanov",sale,apartment,195000,AZN,2722,159
+2026-12,2026-12-01,metro,baki,Bakı,Баку,Baku,hezi-aslanov,"Həzi Aslanov","Ази Асланов","Hazi Aslanov",rent,apartment,600,AZN/month,,83
+2026-12,2026-12-01,metro,baki,Bakı,Баку,Baku,iceriseher,İçərişəhər,Ичеришехер,Icherisheher,sale,apartment,307500,AZN,3730,20
+2026-12,2026-12-01,metro,baki,Bakı,Баку,Baku,iceriseher,İçərişəhər,Ичеришехер,Icherisheher,rent,apartment,750,AZN/month,,20
+2026-12,2026-12-01,metro,baki,Bakı,Баку,Baku,insaatcilar,İnşaatçılar,Иншаатчылар,Inshaatchilar,sale,apartment,225500,AZN,2706,104
+2026-12,2026-12-01,metro,baki,Bakı,Баку,Baku,insaatcilar,İnşaatçılar,Иншаатчылар,Inshaatchilar,rent,apartment,639,AZN/month,,86
+2026-12,2026-12-01,metro,baki,Bakı,Баку,Baku,koroglu,Koroğlu,Кёроглу,Koroglu,sale,apartment,259000,AZN,3286,31
+2026-12,2026-12-01,metro,baki,Bakı,Баку,Baku,koroglu,Koroğlu,Кёроглу,Koroglu,rent,apartment,600,AZN/month,,12
+2026-12,2026-12-01,metro,baki,Bakı,Баку,Baku,memar-ecemi,"Memar Əcəmi","Мемар Аджеми","Memar Ajami",sale,apartment,185000,AZN,2778,61
+2026-12,2026-12-01,metro,baki,Bakı,Баку,Baku,memar-ecemi,"Memar Əcəmi","Мемар Аджеми","Memar Ajami",rent,apartment,600,AZN/month,,76
+2026-12,2026-12-01,metro,baki,Bakı,Баку,Baku,neftciler,Neftçilər,Нефтчиляр,Neftchilar,sale,apartment,224000,AZN,2810,37
+2026-12,2026-12-01,metro,baki,Bakı,Баку,Baku,neftciler,Neftçilər,Нефтчиляр,Neftchilar,rent,apartment,650,AZN/month,,30
+2026-12,2026-12-01,metro,baki,Bakı,Баку,Baku,neriman-nerimanov,"Nəriman Nərimanov","Нариман Нариманов","Nariman Narimanov",sale,apartment,291500,AZN,3537,66
+2026-12,2026-12-01,metro,baki,Bakı,Баку,Baku,neriman-nerimanov,"Nəriman Nərimanov","Нариман Нариманов","Nariman Narimanov",rent,apartment,700,AZN/month,,56
+2026-12,2026-12-01,metro,baki,Bakı,Баку,Baku,nesimi,Nəsimi,Насими,Nasimi,sale,apartment,215000,AZN,2846,21
+2026-12,2026-12-01,metro,baki,Bakı,Баку,Baku,nesimi,Nəsimi,Насими,Nasimi,rent,apartment,650,AZN/month,,19
+2026-12,2026-12-01,metro,baki,Bakı,Баку,Baku,nizami,Nizami,Низами,Nizami,sale,apartment,292500,AZN,3485,52
+2026-12,2026-12-01,metro,baki,Bakı,Баку,Baku,nizami,Nizami,Низами,Nizami,rent,apartment,1000,AZN/month,,45
+2026-12,2026-12-01,metro,baki,Bakı,Баку,Baku,qara-qarayev,"Qara Qarayev","Гара Гараев","Gara Garayev",sale,apartment,252500,AZN,3013,66
+2026-12,2026-12-01,metro,baki,Bakı,Баку,Baku,qara-qarayev,"Qara Qarayev","Гара Гараев","Gara Garayev",rent,apartment,650,AZN/month,,46
+2026-12,2026-12-01,metro,baki,Bakı,Баку,Baku,sah-ismayil-xetai,"Şah İsmayıl Xətai","Шах Исмаил Хатаи","Shah Ismayil Khatai",sale,apartment,369000,AZN,3416,75
+2026-12,2026-12-01,metro,baki,Bakı,Баку,Baku,sah-ismayil-xetai,"Şah İsmayıl Xətai","Шах Исмаил Хатаи","Shah Ismayil Khatai",rent,apartment,1200,AZN/month,,53
+2026-12,2026-12-01,metro,baki,Bakı,Баку,Baku,sahil,Sahil,Сахил,Sahil,sale,apartment,410000,AZN,4531,17
+2026-12,2026-12-01,metro,baki,Bakı,Баку,Baku,sahil,Sahil,Сахил,Sahil,rent,apartment,1150,AZN/month,,8
+2026-12,2026-12-01,metro,baki,Bakı,Баку,Baku,xalqlar-dostlugu,"Xalqlar Dostluğu","Халглар Достлугу","Khalglar Dostlugu",sale,apartment,194000,AZN,2748,48
+2026-12,2026-12-01,metro,baki,Bakı,Баку,Baku,xalqlar-dostlugu,"Xalqlar Dostluğu","Халглар Достлугу","Khalglar Dostlugu",rent,apartment,600,AZN/month,,33
