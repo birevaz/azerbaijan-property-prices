@@ -5,7 +5,9 @@ Median asking prices for flats, houses, land and offices in Azerbaijan, for sale
 metro station.
 
 The same figures, live and with charts: [birev.az/qiymetler](https://birev.az/qiymetler)
-([Baku](https://birev.az/qiymetler/baki)). Azerbaijani: [README.az.md](README.az.md).
+([Baku](https://birev.az/qiymetler/baki)). On Kaggle:
+[birevaz/azerbaijan-property-prices](https://www.kaggle.com/datasets/birevaz/azerbaijan-property-prices).
+Azerbaijani: [README.az.md](README.az.md).
 
 ## Files
 

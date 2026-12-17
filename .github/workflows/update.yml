@@ -1,6 +1,6 @@
-# On the 2nd of each month: take the new month from birev.az, commit it, and send the same file to Kaggle.
-# Secrets (Settings → Secrets and variables → Actions): KAGGLE_USERNAME and KAGGLE_KEY from kaggle.com → Settings → API.
-# Without them the Kaggle step is skipped and only the repository is updated.
+# On the 2nd of each month: take the new month from birev.az and commit it. Kaggle
+# (kaggle.com/datasets/birevaz/azerbaijan-property-prices) pulls data/birev_prices_monthly.csv from this repository
+# itself, weekly (its «Update frequency», remote source raw.githubusercontent.com) — no key here.
 name: Monthly update
 
 on:
@@ -14,9 +14,6 @@ permissions:
 jobs:
   update:
     runs-on: ubuntu-latest
-    env:
-      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
-      KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
     steps:
       - uses: actions/checkout@v4
 
@@ -24,31 +21,11 @@ jobs:
         run: ./scripts/update.sh
 
       - name: Commit
-        id: commit
         run: |
           git config user.name "Birev"
           git config user.email "info@birev.az"
           git add data
-          if git diff --cached --quiet; then
-            echo "changed=0" >> "$GITHUB_OUTPUT"
-          else
+          if ! git diff --cached --quiet; then
             git commit -m "Prices for $(date -u +%Y-%m)"
             git push
-            echo "changed=1" >> "$GITHUB_OUTPUT"
-          fi
-
-      # A run started by hand always goes to Kaggle: the first one creates the data set there.
-      - name: Kaggle
-        if: (steps.commit.outputs.changed == '1' || github.event_name == 'workflow_dispatch') && env.KAGGLE_KEY != ''
-        run: |
-          pip install --quiet kaggle
-          mkdir -p /tmp/kaggle
-          cp data/birev_prices_monthly.csv /tmp/kaggle/
-          # The data set lives under the Kaggle account whose key this is.
-          python3 -c 'import json,os; m=json.load(open("dataset-metadata.json")); m["id"]=os.environ["KAGGLE_USERNAME"]+"/"+m["id"].split("/")[1]; json.dump(m,open("/tmp/kaggle/dataset-metadata.json","w"),ensure_ascii=False,indent=2)'
-          id="$(python3 -c 'import json; print(json.load(open("/tmp/kaggle/dataset-metadata.json"))["id"])')"
-          if kaggle datasets status "$id" >/dev/null 2>&1; then
-            kaggle datasets version -p /tmp/kaggle -m "Prices for $(date -u +%Y-%m)"
-          else
-            kaggle datasets create -p /tmp/kaggle --public
           fi

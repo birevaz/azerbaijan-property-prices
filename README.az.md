@@ -4,7 +4,9 @@ Azərbaycanda mənzil, həyət evi, torpaq və ofislərin satış və kirayə ü
 [Birev](https://birev.az) daşınmaz əmlak elanları saytı qeydə alır. Bakı rayonlar və metro stansiyaları üzrə bölünür.
 
 Eyni rəqəmlər canlı, qrafiklərlə: [birev.az/qiymetler](https://birev.az/qiymetler)
-([Bakı](https://birev.az/qiymetler/baki)). English: [README.md](README.md).
+([Bakı](https://birev.az/qiymetler/baki)). Kaggle-da:
+[birevaz/azerbaijan-property-prices](https://www.kaggle.com/datasets/birevaz/azerbaijan-property-prices).
+English: [README.md](README.md).
 
 ## Fayl
 
